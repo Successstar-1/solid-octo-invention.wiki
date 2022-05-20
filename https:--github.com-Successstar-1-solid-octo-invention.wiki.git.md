@@ -1,1 +1,0 @@
-https://github.com/Successstar-1/solid-octo-invention.wiki.git
